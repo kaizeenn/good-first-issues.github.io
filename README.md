@@ -206,3 +206,5 @@ If you have questions or suggestions (or found a bug), you can always write to [
 ## License
 
 This is open-sourced software licensed under the [MIT License](https://github.com/good-first-issues/good-first-issues.github.io/blob/main/LICENSE).
+
+- [Khairil](https://github.com/kaizeenn)
